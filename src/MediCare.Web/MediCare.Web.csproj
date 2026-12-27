@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	  <UserSecretsId>8f25baee-4c62-447a-99fb-3fbd5da3c815</UserSecretsId>
+  </PropertyGroup>
+	<ItemGroup>
+		<Watch Remove="App_Data\uploads\**" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.*">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Serilog.AspNetCore" Version="8.*" />
+		<PackageReference Include="Serilog.Sinks.File" Version="6.*" />
+		<ProjectReference Include="..\MediCare.Services\MediCare.Services.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+		<Folder Include="Views\MedicalDocuments\" />
+		<Folder Include="wwwroot\images\defaults\doctors\" />
+		<Folder Include="wwwroot\images\defaults\home\" />
+	</ItemGroup>
+</Project>
